@@ -1,0 +1,329 @@
+﻿body {
+    margin: 10px;
+    background-color:#AB7E4C;
+}
+
+/* Default layout for PCs and laptops */
+
+.column {
+    width: 33.33%;
+}
+
+/* Responsive layout for tablets */
+
+@media screen and (max-width: 900px) {
+
+    .column {
+        width: 50%;
+    }
+}
+
+
+/* Responsive layout for mobile phones */
+
+
+@media screen and (max-width: 600px) {
+
+
+    .column {
+        width: 100%;
+    }
+}
+
+/***************** Style the header******************* */
+/* Create two equal columns that floats next to each other */
+.HeaderColumnLeft {
+    background-image: url('../Images/mycustomhotbeanslogo.png');
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    float: left;
+    width: 40%;
+    height: 22vh;
+}
+/* Create two equal columns that floats next to each other */
+.HeaderColumnRight {
+    overflow: auto;
+    background-color: #F5F5DC;
+    border-radius: 20px;
+    float: right;
+    height: 20vh;
+    width: 60%;
+}
+/* Clear floats after the columns */
+.HeaderRow:after{
+    content: "";
+    display: table;
+    clear: both;
+    background-color: #f1f1f1;}
+.HeaderTitle {
+        padding-top:20px;
+        text-align:center;
+        font-family: 'MS Reference Sans Serif';
+        font-style: italic;
+        font-size: 4vh;}
+.HeaderText {
+    padding-top: 10px;
+    text-align: center;
+    font-family: 'MS Reference Sans Serif';
+    background-color: #F5F5DC;
+    font-style: italic;
+    font-size: 2vh;
+}
+/***************** Style the nav bar******************* */
+/* The navbar container */
+.topnav {
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: #F5F5DC;
+}
+    /* Navbar links */
+    .topnav a {
+        float: left;
+        display: normal;
+        color: #f2f2f2;
+        text-align: center;
+        border-radius: 20px;
+        padding: 2vh 8vh;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 2vh;
+        width: 18vh;
+    }
+        /* Links - change color on hover */
+        .topnav a:hover {
+            background-color:white;
+            color: black;
+        }
+/*Making the centre column tan to match aesthetics*/
+.columnCentre {
+    background-color: #F5F5DC;
+    padding: 2vh 6vh;
+    border-radius: 20px;
+}
+
+.columnCentreUsefulLink {
+    width: 50%;
+    margin: 20px auto;
+    padding: 20px 30px;
+    height: auto;
+    background-color: #F5F5DC;
+    padding: 2vh 6vh;
+    border-radius: 20px;
+}
+
+.columnCentreVacancies {
+    width: 70%;
+    margin: 20px auto;
+    padding: 20px 30px;
+    height: auto;
+    background-color: #F5F5DC;
+    padding: 2vh 6vh;
+    border-radius: 20px;
+}
+
+
+button {
+    background: #C89D7C;
+    color: ##FFFFFF;
+    border: solid #F5EFE6 2px;
+    display: inline-block;
+    cursor: pointer;
+    line-height: 4px;
+    padding: 22px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    border-radius: 20px;
+    height: 14px;
+    font-family: Helvetica;
+    width: 185px;
+    font-size: 13px;
+    font-weight: 900;
+    box-shadow: 1px 1px 6px 0px #000000;
+    -webkit-box-shadow: 1px 1px 6px 0px #000000;
+    -moz-box-shadow: 1px 1px 6px 0px #000000;
+    text-shadow: 1px 1px 6px #000000;
+    text-decoration: none;
+    display: inline-block;
+    cursor: pointer;
+}
+
+ol {
+    font-family: verdana;
+}
+
+
+.footer {
+    text-align: center;
+    margin-left: 40vh;
+    padding: 1%;
+    width: 100vh;
+    height: 10vh;
+    background-image: url('../Images/ciscologo.png'), url('../Images/Microsoftlogo.png'), url('../Images/awslogo.png');
+    background-position: left, center, right;
+    background-size: contain, 200px, contain;
+    background-repeat: no-repeat, no-repeat, no-repeat;
+}
+
+
+.Error {
+    color: #b00020;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.columnCentre input, .columnCentre select,
+.columnCentre textarea { max-width: 95%; }
+.columnCentre textarea { box-sizing: border-box; }
+
+.header-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px; 
+    background-color: #f6f4dc; 
+    padding: 2rem;
+    text-align: center;
+}
+
+.bg-video {
+    position: absolute;
+    inset: 0; /* Shorthand for top, right, bottom, left: 0 */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+/* subtle light or dark overlay to keep text readable over motion */
+.header-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.header-content {
+    position: relative;
+    color: white;
+    z-index: 4;
+    font-family: 'MS Reference Sans Serif'
+}
+
+.header-card h1 {
+    font-family: 'MS Reference Sans Serif'
+    margin: 0;
+    font-style: italic;
+}
+
+.copyright {
+    font-family: 'MS Reference Sans Serif'
+    margin: 0.75rem 0 0;
+    font-style: italic;
+    color: white;
+}
+
+
+.reviews-section {
+    background-color: #F5F5DC;
+    border-radius: 14px;
+    padding: 24px 28px;
+    margin: 20px auto;
+    max-width: 1500px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1a1a1a;
+}
+
+    .reviews-section h2 {
+        margin-top: 0;
+        margin-bottom: 6px;
+        font-size: 1.5rem;
+    }
+
+.reviews-intro {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #3a3529;
+    font-size: 0.98rem;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.review-card {
+    background-color: #fffdf5;
+    border: 2px solid #b8926a; 
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.review-rating {
+    color: #9c5a19;
+    font-size: 1.05rem;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.review-quote {
+    margin: 0 0 14px 0;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+.review-author strong {
+    display: block;
+    font-size: 0.95rem;
+}
+
+.review-author span {
+    display: block;
+    font-size: 0.85rem;
+    color: #4f483b;
+    margin-top: 2px;
+}
+
+.satisfaction-banner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    background-color: #fffdf8;
+    border: 1px solid #b8926a;
+    border-radius: 12px;
+    padding: 14px 20px;
+    margin: 16px 0 20px;
+}
+
+.satisfaction-stat {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.satisfaction-number {
+    font-size: 28px;
+    font-weight: 700;
+    color: #6b4c2a;
+}
+
+.satisfaction-label {
+    font-size: 15px;
+    font-family: Helvetica;
+    font-weight: 600;
+    align-items: center;
+    color: #2b2118;
+}
+
+.satisfaction-note {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    align-items: center;
+    color: #4a3f35;
+}

@@ -1,0 +1,118 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Hot Beans - Work for Us</title>
+    <script src="Scripts/WorkForUs.js" defer></script>
+    <link rel="stylesheet" type="text/css" href="Styles/Unit6_Style.css" />
+</head>
+<body style="font-family:Tahoma">
+    <!-- the header row contains the image and the text -->
+    <div class="HeaderRow">
+        <div class="HeaderColumnLeft">
+        </div>
+        <div class="header-card">
+            <video class="bg-video" autoplay loop muted playsinline>
+                <source src="Backgroundvideoloop.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+            </video>
+            <div class="header-content">
+                <h1>The Hot Beans</h1>
+                <p class="copyright">All text copyright (c) The Hot Beans 2026</p>
+            </div>
+        </div>
+    </div>
+    <hr />
+    <!-- the main menu, all the rollover content is in the CSS -->
+    <div class="topnav">
+        <a href="index.html"><button>Home</button></a>
+        <a href="CompanyProfile.html"><button>Company Profile</button></a>
+        <a href="Employees.html"><button>Employees</button></a>
+        <a href="CurrentVacancies.html"><button>Current Vacancies</button></a>
+        <a href="WorkForUs.html"><button>Work For Us!</button></a>
+        <a href="UsefulLinks.html"><button>Useful Links</button></a>
+    </div>
+    <hr />
+    <!--Style the main contents-->
+    <div class="row">
+        <div class="columnLeft">
+            <!-- empty content to maintain text flow-->
+            <h1> </h1>
+        </div>
+        <!-- the centre column -->
+        <div class="columnCentre">
+            <h1 class="HeaderTitle">Work for Us</h1>
+            <h2 class="HeaderText">Apply for a Vacancy at Hot Beans Web and you might be our next employee!</h2>
+            <h1>Work For The Hot Beans Company</h1>
+            <h2>Please complete the following online application form</h2>
+            <h2>All fields marked with a * are required</h2>
+            <form name="VacancyApplicationForm"
+                  action="ThankYou.html" method="get"
+                  onsubmit="return ValidateVacancyForm()">
+                <p>
+                    <label for="fname">* First Name:</label>
+                    <input type="text" id="fname" name="fname"><br>
+                    <span id="fNameError" class="Error"></span>
+                </p>
+                <p>
+                    <label for="sname">* Last Name:</label>
+                    <input type="text" id="sname" name="sname"><br>
+                    <span id="sNameError" class="Error"></span>
+                </p>
+                <p>
+                    * Are you a UK resident?
+                    <input type="radio" id="ukResidentYes" name="ukResident" value="Yes">
+                    <label for="ukResidentYes">Yes</label>
+                    <input type="radio" id="ukResidentNo" name="ukResident" value="No">
+                    <label for="ukResidentNo">No</label><br>
+                    <span id="ukResidentError" class="Error"></span>
+                </p>
+                <p>
+                    <label for="telNo">* Telephone contact details:</label>
+                    <input type="tel" id="telNo" name="telNo"><br>
+                    <span id="telNoError" class="Error"></span>
+                </p>
+                <p>
+                    <label for="JobType">* Select the job:</label>
+                    <select name="JobType" id="JobType">
+                        <option value="">-- Choose a job --</option>
+                        <option value="Junior Web Developer">Junior Web Developer</option>
+                        <option value="Senior Web Developer">Senior Web Developer</option>
+                        <option value="Web Analyst">Web Analyst</option>
+                    </select><br>
+                    <span id="JobTypeError" class="Error"></span>
+                </p>
+                <p>
+                    <label for="txtAnyOtherInfo">
+                        Other information to support
+                        your application:
+                    </label><br>
+                    <textarea id="txtAnyOtherInfo" name="txtAnyOtherInfo"
+                              rows="4" cols="50"></textarea>
+                </p>
+                <p><button type="submit">Apply Now</button></p>
+
+            </form>
+        </div>
+        <div class="columnRight"></div>
+    </div>
+    <hr />
+    <div class="footer"> </div>
+
+    <table>
+        <tr>
+            <td><img width=50 height=50 src="images/Xlogo.png">
+            <td>
+            <td><img width=50 height=50 src="images/facebooklogo.png">
+            <td>
+            <td>
+                <img width=50 height=50 src="images/instagramlogo.png">
+            <td>
+            <td><img width=50 height=50 src="images/Linkedinlogo.png">
+            <td>
+
+        </tr>
+    </table>
+</body>
+</html>
