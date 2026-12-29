@@ -27,12 +27,20 @@ body {
 
 
 @media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+  }
 
-
-    .column {
-        width: 100%;
-    }
+  /* Make buttons easier to tap on phones */
+  nav a, button {
+    display: block;
+    width: 90%;
+    margin: 10px auto;
+    padding: 12px;
+    font-size: 16px;
+  }
 }
+
 
 /***************** Style the header******************* */
 /* Create two equal columns that floats next to each other */
